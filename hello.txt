@@ -1,3 +1,7 @@
 Hello! This is my first GitHub project.
 
 I am learning Git and GitHub.
+
+My GitHub learning journey has started.
+
+Today I am learning commits and version control.
